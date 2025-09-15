@@ -27,6 +27,8 @@ Here’s a snapshot of the interactive Power BI dashboard built on top of the ML
 
 ![AuditLens Dashboard](dashboard.png)
 
+![AuditLens Dashboard 2](dashboard2.png)
+
 ---
 
 ## 📂 Repo Structure
